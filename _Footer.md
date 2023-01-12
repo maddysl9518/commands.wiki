@@ -9,6 +9,10 @@ AWS Access Key ID [****************XKUG]:
 AWS Secret Access Key [****************3xDA]:
 Default region name [us-east-1]:
 
+
+
+aws ec2 describe-instances
+
 ------------------ssh to ec2 machine-----------------
 
 PS C:\Users\mlokhand> ssh -i C:\Users\mlokhand\Desktop\keys\newkey\devops.pem ec2-user@3.83.86.33
